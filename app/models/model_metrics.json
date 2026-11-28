@@ -1,0 +1,51 @@
+{
+  "dataset": "synthetic_sensor_data",
+  "test_samples": 400,
+  "accuracy": 1.0,
+  "failure_precision": 1.0,
+  "failure_recall": 1.0,
+  "failure_f1": 1.0,
+  "confusion_matrix": [
+    [
+      369,
+      0
+    ],
+    [
+      0,
+      31
+    ]
+  ],
+  "classification_report": {
+    "normal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 369.0
+    },
+    "failure": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 31.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 400.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 400.0
+    }
+  },
+  "feature_importance": {
+    "temperature": 0.2428,
+    "vibration": 0.2587,
+    "pressure": 0.1864,
+    "rpm": 0.3121
+  }
+}
